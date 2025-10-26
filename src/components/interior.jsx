@@ -1,6 +1,6 @@
-import React from 'react'
 
 
+ 
 export default function Interior(){
 return (
 <section className="section interior">
